@@ -13,7 +13,7 @@ part2
   countries
   ```
 
-  ```
+  ```mermaid
   
   sequenceDiagram
     participant browser
